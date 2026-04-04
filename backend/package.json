@@ -1,5 +1,6 @@
 {
   "name": "wifi-billing-system-api",
+  "homepage": "https://sirmbur.github.io/wifi-billing-system/",
   "version": "1.0.0",
   "description": "WiFi Billing System API",
   "main": "src/server.js",

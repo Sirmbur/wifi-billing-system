@@ -14,7 +14,7 @@ export const useAuth = () => {
     setLoading(true);
     setError(null);
     try {
-      const response = await axios.post('http://localhost:5000/api/auth/login', { email, password });
+      const response = await axios.post('https://on-wifi.onrender.com/api/auth/login', { email, password });
       const { user, token } = response.data;
       localStorage.setItem('user', JSON.stringify(user));
       localStorage.setItem('token', token);
@@ -33,7 +33,7 @@ export const useAuth = () => {
     setLoading(true);
     setError(null);
     try {
-      const response = await axios.post('http://localhost:5000/api/auth/register', {
+      const response = await axios.post('https://on-wifi.onrender.com/api/auth/register', {
         email,
         password,
         name,

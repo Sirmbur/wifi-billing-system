@@ -1,5 +1,5 @@
 import React from 'react';
-import './styles.css';
+import '../styles/styles.css';
 
 export const Header = ({ user, onLogout }) => (
   <header className="header">
